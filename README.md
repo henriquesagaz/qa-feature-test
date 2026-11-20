@@ -27,17 +27,17 @@ git clone [https://github.com/henriquesagaz/qa-feature-test.git](https://github.
 
 ### 2. Executar o setup automático
 
-cd qa-feature-test
-make setup
+* cd qa-feature-test
+* make setup
 
 ### 3. Acessar a aplicação
 
-Aplicação Web: http://localhost:8000
-Servidor de Assets (Vite): http://localhost:5173
+* **Aplicação Web:** http://localhost:8000
+* **Servidor de Assets (Vite):** http://localhost:5173
 
 ### 🛠️ Comandos úteis do Makefile
 
-make up — Inicia os containers em segundo plano.
-make down — Para e remove os containers ativos.
-make test — Executa a suíte de testes unitários/feature.
-make fresh-db — Reseta o banco de dados e roda as migrações/seeders novamente.
+* **make up** — Inicia os containers em segundo plano.
+* **make down** — Para e remove os containers ativos.
+* **make test** — Executa a suíte de testes unitários/feature.
+* **make fresh-db** — Reseta o banco de dados e roda as migrações/seeders novamente.
